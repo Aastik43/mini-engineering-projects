@@ -11,6 +11,7 @@ I built an ESP32-based system to calculate unknown resistance, displaying the me
 - ESP32 development board
 - SSD1306 128x64 OLED
 - Active buzzer
+- 1 kΩ reference resistor
 - Breadboard and jumper wires
 
 ## Implementation
@@ -52,9 +53,11 @@ I experimentally determined the vOut readings for a jumper wire and an open circ
 - Experimental measurement and calibration
 - Embedded C++ programming
 
-## Limitations and Future Improvements | Possible Fix
+## Limitations | Possible Fix
 
 - R_2 can become too large, causing a false open-circuit reading | Allow selectable reference (R_1) resistors.
+
+Intended for testing unpowered and disconnected circuits only.
 
 ## Source Code
 
